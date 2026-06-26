@@ -1,0 +1,2 @@
+TweeterPy>=2.0.15
+openpyxl>=3.1.0
